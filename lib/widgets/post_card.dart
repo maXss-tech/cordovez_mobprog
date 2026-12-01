@@ -5,7 +5,7 @@ import 'package:cordovez_mobprog/widgets/post_image_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-class NewsfeedCard extends StatelessWidget {
+class PostCard extends StatelessWidget {
   final String userName;
   final String postContent;
   final String date;
@@ -14,7 +14,7 @@ class NewsfeedCard extends StatelessWidget {
   final String? avatarPath;
   final String? postImagePath;
 
-  const NewsfeedCard({
+  const PostCard({
     super.key,
     required this.userName,
     required this.postContent,

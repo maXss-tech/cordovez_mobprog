@@ -1,4 +1,4 @@
-import 'package:cordovez_mobprog/widgets/newsfeed_card.dart';
+import 'package:cordovez_mobprog/widgets/post_card.dart';
 import 'package:flutter/material.dart';
 
 class NewsfeedScreen extends StatelessWidget {
@@ -8,14 +8,14 @@ class NewsfeedScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListView(
       children: const [
-        NewsfeedCard(
+        PostCard(
           userName: '【entity-Steve Rogers¦canonical_name=Steve Rogers】',
           postContent: 'I can do this all day! #AvengersAssemble',
           date: '2 hours ago',
           numOfLikes: 10,
           avatarPath: 'assets/images/captain_avatar.jpg',
         ),
-        NewsfeedCard(
+        PostCard(
           userName: 'Tony Stark',
           postContent: 'I am 【entity-Iron Man¦canonical_name=Iron Man】. #GeniusBillionairePlayboyPhilanthropist',
           date: 'December 1, 2023',
@@ -24,7 +24,7 @@ class NewsfeedScreen extends StatelessWidget {
           avatarPath: 'assets/images/ironman_avatar.jpg',
           postImagePath: 'assets/images/iron_man.jpg',
         ),
-        NewsfeedCard(
+        PostCard(
           userName: 'jabibi',
           postContent: 'I am 【entity-Iron Man¦canonical_name=Iron Man】. #GeniusBillionairePlayboyPhilanthropist',
           date: 'December 1, 2023',
@@ -33,7 +33,7 @@ class NewsfeedScreen extends StatelessWidget {
           avatarPath: 'assets/images/ironman_avatar.jpg',
           postImagePath: 'assets/images/iron_man.jpg',
         ),
-        NewsfeedCard(
+        PostCard(
           userName: 'tender hotdog',
           postContent: 'I am 【entity-Iron Man¦canonical_name=Iron Man】. #GeniusBillionairePlayboyPhilanthropist',
           date: 'December 1, 2023',
@@ -42,7 +42,7 @@ class NewsfeedScreen extends StatelessWidget {
           avatarPath: 'assets/images/ironman_avatar.jpg',
           postImagePath: 'assets/images/iron_man.jpg',
         ),
-        NewsfeedCard(
+        PostCard(
           userName: 'boiled egg',
           postContent: 'I am 【entity-Iron Man¦canonical_name=Iron Man】. #GeniusBillionairePlayboyPhilanthropist',
           date: 'December 1, 2023',
@@ -51,7 +51,7 @@ class NewsfeedScreen extends StatelessWidget {
           avatarPath: 'assets/images/ironman_avatar.jpg',
           postImagePath: 'assets/images/iron_man.jpg',
         ),
-        NewsfeedCard(
+        PostCard(
           userName: 'boiled potato',
           postContent: 'I am 【entity-Iron Man¦canonical_name=Iron Man】. #GeniusBillionairePlayboyPhilanthropist',
           date: 'December 1, 2023',
@@ -60,7 +60,7 @@ class NewsfeedScreen extends StatelessWidget {
           avatarPath: 'assets/images/ironman_avatar.jpg',
           postImagePath: 'assets/images/iron_man.jpg',
         ),
-        NewsfeedCard(
+        PostCard(
           userName: 'adobo chicken',
           postContent: 'I am 【entity-Iron Man¦canonical_name=Iron Man】. #GeniusBillionairePlayboyPhilanthropist',
           date: 'December 1, 2023',
@@ -69,7 +69,7 @@ class NewsfeedScreen extends StatelessWidget {
           avatarPath: 'assets/images/ironman_avatar.jpg',
           postImagePath: 'assets/images/iron_man.jpg',
         ),
-        NewsfeedCard(
+        PostCard(
           userName: 'rica mi',
           postContent: 'I am 【entity-Iron Man¦canonical_name=Iron Man】. #GeniusBillionairePlayboyPhilanthropist',
           date: 'December 1, 2023',
@@ -78,7 +78,7 @@ class NewsfeedScreen extends StatelessWidget {
           avatarPath: 'assets/images/ironman_avatar.jpg',
           postImagePath: 'assets/images/iron_man.jpg',
         ),
-        NewsfeedCard(
+        PostCard(
           userName: 'june marshmallow',
           postContent: 'I am 【entity-Iron Man¦canonical_name=Iron Man】. #GeniusBillionairePlayboyPhilanthropist',
           date: 'December 1, 2023',
@@ -87,7 +87,7 @@ class NewsfeedScreen extends StatelessWidget {
           avatarPath: 'assets/images/ironman_avatar.jpg',
           postImagePath: 'assets/images/iron_man.jpg',
         ),
-        NewsfeedCard(
+        PostCard(
           userName: 'bok lang',
           postContent: 'I am 【entity-Iron Man¦canonical_name=Iron Man】. #GeniusBillionairePlayboyPhilanthropist',
           date: 'December 1, 2023',
@@ -96,7 +96,7 @@ class NewsfeedScreen extends StatelessWidget {
           avatarPath: 'assets/images/ironman_avatar.jpg',
           postImagePath: 'assets/images/iron_man.jpg',
         ),
-        NewsfeedCard(
+        PostCard(
           userName: 'clairo',
           postContent: 'I am 【entity-Iron Man¦canonical_name=Iron Man】. #GeniusBillionairePlayboyPhilanthropist',
           date: 'December 1, 2023',
@@ -105,7 +105,7 @@ class NewsfeedScreen extends StatelessWidget {
           avatarPath: 'assets/images/ironman_avatar.jpg',
           postImagePath: 'assets/images/iron_man.jpg',
         ),
-        NewsfeedCard(
+        PostCard(
           userName: 'bok vi',
           postContent: 'I am 【entity-Iron Man¦canonical_name=Iron Man】. #GeniusBillionairePlayboyPhilanthropist',
           date: 'December 1, 2023',
