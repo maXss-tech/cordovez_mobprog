@@ -22,3 +22,7 @@ Enhancement 3: Changed Like and Comment to widget-based ActionBarWidget using Ge
 * **Layout & Text Overflow:** Wrapped columns in `Expanded` widgets to handle long descriptions without breaking horizontal constraints.
 * **PageView Synchronization:** Replaced placeholder widgets and linked `_selectedIndex` across `onPageChanged` and `jumpToPage()`.
 * **Asset Path Configuration:** Standardized `avatarPath` as an optional parameter and verified image assets in `pubspec.yaml`.
+
+
+### lab 3
+I integrated your widgets by importing them into other screens, where `PostCard` was used in both the Newsfeed and Profile, `CustomButton` was used for Follow and Message, and `CustomInfo` was used for Notification and About. I encountered a `const` error on the button which I fixed by removing `const` from the parent, a markup that leaked into the names which I cleaned with Regex Replace, boxed icons which I fixed with `flutter clean` and changing to `Icons.mode_comment`, a grey cover which I fixed by changing to `COCO.jpg` and `DOG.jpg`, and a `TabBarView` overflow which I fixed by giving it a fixed height of `500`.

@@ -19,155 +19,84 @@ class _NotificationScreenState extends State<NotificationScreen> {
           width: ScreenUtil().screenWidth,
           child: Column(
             children: const [
-              NotificationWidget(
+              CustomInfo(
                 description: 'Sample description',
                 post: 'Sample Post',
                 name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
+                imagePath: 'assets/images/iron_man.jpg',
               ),
-              NotificationWidget(
+              CustomInfo(
                 description: 'Sample description',
                 post: 'Sample Post',
                 name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
+                imagePath: 'assets/images/iron_man.jpg',
               ),
-              NotificationWidget(
+              CustomInfo(
                 description: 'Sample description',
                 post: 'Sample Post',
                 name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
+                imagePath: 'assets/images/iron_man.jpg',
               ),
-              NotificationWidget(
+              CustomInfo(
                 description: 'Sample description',
                 post: 'Sample Post',
                 name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
+                imagePath: 'assets/images/iron_man.jpg',
               ),
-              NotificationWidget(
+              CustomInfo(
                 description: 'Sample description',
                 post: 'Sample Post',
                 name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
+                imagePath: 'assets/images/iron_man.jpg',
               ),
-              NotificationWidget(
+              CustomInfo(
                 description: 'Sample description',
                 post: 'Sample Post',
                 name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
+                imagePath: 'assets/images/iron_man.jpg',
               ),
-              NotificationWidget(
+              CustomInfo(
                 description: 'Sample description',
                 post: 'Sample Post',
                 name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
+                imagePath: 'assets/images/iron_man.jpg',
               ),
-              NotificationWidget(
+              CustomInfo(
                 description: 'Sample description',
                 post: 'Sample Post',
                 name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
+                imagePath: 'assets/images/iron_man.jpg',
               ),
-              NotificationWidget(
+              CustomInfo(
                 description: 'Sample description',
                 post: 'Sample Post',
                 name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
+                imagePath: 'assets/images/iron_man.jpg',
               ),
-              NotificationWidget(
+              CustomInfo(
                 description: 'Sample description',
                 post: 'Sample Post',
                 name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
+                imagePath: 'assets/images/iron_man.jpg',
               ),
-              NotificationWidget(
+              CustomInfo(
                 description: 'Sample description',
                 post: 'Sample Post',
                 name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
+                imagePath: 'assets/images/iron_man.jpg',
               ),
-              NotificationWidget(
+              CustomInfo(
                 description: 'Sample description',
                 post: 'Sample Post',
                 name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
+                imagePath: 'assets/images/iron_man.jpg',
               ),
-              NotificationWidget(
+
+                              CustomInfo(
                 description: 'Sample description',
                 post: 'Sample Post',
                 name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
-              ),
-              NotificationWidget(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
-              ),
-              NotificationWidget(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
-              ),
-              NotificationWidget(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
-              ),
-              NotificationWidget(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
-              ),
-              NotificationWidget(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
-              ),
-              NotificationWidget(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
-              ),
-              NotificationWidget(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
-              ),
-              NotificationWidget(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
-              ),
-              NotificationWidget(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
-              ),
-              NotificationWidget(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
-              ),
-              NotificationWidget(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
-              ),
-              NotificationWidget(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                avatarPath: 'assets/images/iron_man.jpg',
+                imagePath: 'assets/images/iron_man.jpg',
               ),
               Divider(),
             ],
