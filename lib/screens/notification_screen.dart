@@ -1,108 +1,31 @@
 import 'package:cordovez_mobprog/widgets/custom_info.dart';
+import 'package:cordovez_mobprog/widgets/post_card.dart'; // Dito galing yung appNotifications
 import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-class NotificationScreen extends StatefulWidget {
+class NotificationScreen extends StatelessWidget {
   const NotificationScreen({super.key});
 
   @override
-  State<NotificationScreen> createState() => _NotificationScreenState();
-}
-
-class _NotificationScreenState extends State<NotificationScreen> {
-  @override
   Widget build(BuildContext context) {
-    return ListView(
-      children: [
-        Container(
-          color: Colors.white,
-          width: ScreenUtil().screenWidth,
-          child: Column(
-            children: const [
-              CustomInfo(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                imagePath: 'assets/images/iron_man.jpg',
-              ),
-              CustomInfo(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                imagePath: 'assets/images/iron_man.jpg',
-              ),
-              CustomInfo(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                imagePath: 'assets/images/iron_man.jpg',
-              ),
-              CustomInfo(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                imagePath: 'assets/images/iron_man.jpg',
-              ),
-              CustomInfo(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                imagePath: 'assets/images/iron_man.jpg',
-              ),
-              CustomInfo(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                imagePath: 'assets/images/iron_man.jpg',
-              ),
-              CustomInfo(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                imagePath: 'assets/images/iron_man.jpg',
-              ),
-              CustomInfo(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                imagePath: 'assets/images/iron_man.jpg',
-              ),
-              CustomInfo(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                imagePath: 'assets/images/iron_man.jpg',
-              ),
-              CustomInfo(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                imagePath: 'assets/images/iron_man.jpg',
-              ),
-              CustomInfo(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                imagePath: 'assets/images/iron_man.jpg',
-              ),
-              CustomInfo(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                imagePath: 'assets/images/iron_man.jpg',
-              ),
-
-                              CustomInfo(
-                description: 'Sample description',
-                post: 'Sample Post',
-                name: 'Sample Name',
-                imagePath: 'assets/images/iron_man.jpg',
-              ),
-              Divider(),
-            ],
-          ),
-        ),
-      ],
+    return ValueListenableBuilder<List<AppNotification>>(
+      valueListenable: appNotifications,
+      builder: (context, list, _) {
+        if (list.isEmpty) {
+          return const Center(child: Text('No notifications yet'));
+        }
+        return ListView.builder(
+          itemCount: list.length,
+          itemBuilder: (context, index) {
+            final n = list[index];
+            return CustomInfo(
+              name: n.name,
+              post: n.message,
+              description: n.time,
+              imagePath: n.imagePath,
+            );
+          },
+        );
+      },
     );
   }
 }
